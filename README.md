@@ -37,6 +37,16 @@ Alongside content creation, I'm learning programming and building my skills step
 
 ---
 
+## 🧪 My Code Playground
+
+Beginner-friendly mini projects — **copy them, run them, modify them!**
+
+👉 **[Browse my projects](https://github.com/FullyTushar/FullyTushar/tree/main/projects)** — password generator, calculator, to-do app, guessing game and more.
+
+⭐ If a project helps you, a star means a lot!
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
